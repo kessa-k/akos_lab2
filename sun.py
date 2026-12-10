@@ -1,0 +1,1 @@
+print('Ia na solneshke lezuu, ia na solneshko glyashuuu')
