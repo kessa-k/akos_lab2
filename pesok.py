@@ -1,1 +1,1 @@
-print('aaa more pesok')
+print('aaa more pesok, aaa vso horosho')
