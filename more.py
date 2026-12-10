@@ -1,1 +1,1 @@
-print('I just love the sea')
+print('I still make 6th task')
