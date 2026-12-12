@@ -1,7 +1,10 @@
-def avg(l):
-    s = 0
-    for x in l:
-        s = s + x+1
-    return s / len(l)
+def average_grade(grades):
+    if len(grades) == 0:
+        return 0
+    total = 0
+    for grade in grades:
+        total = total + grade
+    return total / len(grades)
 
-print(avg([10,9,10]))
+
+print(average_grade([10, 10, 10]))
